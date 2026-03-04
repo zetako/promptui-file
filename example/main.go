@@ -4,7 +4,7 @@ import (
 	"log"
 	"os"
 
-	"github.com/zetako/promptui-file/fileselect"
+	promptuifile "github.com/zetako/promptui-file"
 )
 
 func main() {
@@ -12,7 +12,7 @@ func main() {
 	if err != nil {
 		log.Fatal(err)
 	}
-	selected, err := fileselect.FileSelectFromWithOptions(h, fileselect.FileSelectOptions{
+	selected, err := promptuifile.FileSelectFromWithOptions(h, promptuifile.FileSelectOptions{
 		LabelPrefix:       "select a file:",
 		ShowHidden:        false,
 		AllowToggleHidden: true,

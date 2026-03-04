@@ -1,4 +1,4 @@
-package fileselect
+package promptuifile
 
 import (
 	"fmt"
@@ -74,8 +74,7 @@ func FileSelectFromWithOptions(startDir string, opts FileSelectOptions) (string,
 			Active:   "▸ {{ .Label | cyan }}",
 			Inactive: "  {{ .Label }}",
 			Selected: "✔ {{ .Label | green }}",
-			// Details:  "\n{{ if .IsToggleHidden }}Type: action{{ else if .IsDir }}Type: directory{{ else }}Type: file{{ end }}\nPath: {{ .Path }}\n",
-			Details: "\nPath: {{ .Path }}\n",
+			Details:  "\nPath: {{ .Path }}\n",
 		}
 
 		label := fmt.Sprintf("current at: %s", currentDir)

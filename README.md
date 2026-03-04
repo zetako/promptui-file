@@ -26,11 +26,11 @@ package main
 import (
 	"log"
 
-	"github.com/zetako/promptui-file/fileselect"
+	promptuifile "github.com/zetako/promptui-file"
 )
 
 func main() {
-	_, err := fileselect.FileSelectWithOptions(fileselect.FileSelectOptions{
+	_, err := promptuifile.FileSelectWithOptions(promptuifile.FileSelectOptions{
 		LabelPrefix:       "Select target file:",
 		ShowHidden:        false,
 		AllowToggleHidden: true,
