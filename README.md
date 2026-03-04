@@ -1,5 +1,9 @@
 # promptui-file
 
+[![Go Reference](https://pkg.go.dev/badge/github.com/zetako/promptui-file.svg)](https://pkg.go.dev/github.com/zetako/promptui-file)
+[![Go Version](https://img.shields.io/badge/Go-1.22-00ADD8?logo=go)](https://go.dev/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 A file/directory selector built on top of `github.com/manifoldco/promptui`.
 
 - Directory navigation (`../`)
